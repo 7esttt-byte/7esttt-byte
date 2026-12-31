@@ -1,207 +1,82 @@
 <div align="center">
 
-# 👋 مرحباً، أنا د. وسام عبد الرسول صبر
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Wissam+Saber&fontSize=50&fontAlignY=35&desc=Full-Stack+Developer+%7C+AI+Researcher+%7C+Veterinarian&descAlignY=55">
 
-### 🏥 مدير مستشفى بيطري | 🎓 دكتوراه في الذكاء الاصطناعي | 💻 Full-Stack Developer & AI Researcher
+# 👋 Hi, I'm Dr. Wissam Abdul Rasool Saber
 
-[![GitHub followers](https://img.shields.io/github/followers/7esttt-byte?style=social)](https://github.com/7esttt-byte)
-[![GitHub stars](https://img.shields.io/github/stars/7esttt-byte?style=social)](https://github.com/7esttt-byte?tab=repositories)
+### 🐾 Senior Chief Veterinarian | 💻 AI & Web Developer | 🏥 Director at Karbala Veterinary Hospital
 
-**Building the future of Veterinary Medicine through AI & Technology**
+<img src="https://readme-typing-svg.herokuapp.com/?lines=Welcome+to+my+GitHub+profile!;AI-Powered+Veterinary+Innovator;Open+Source+Contributor;Building+Solutions+for+Real+Problems&center=true&width=500&height=50">
+
+[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/7esttt_byte)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/dr-wissam-saber)
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/7esttt-byte)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:wissam.saber.vet@gmail.com)
 
 </div>
 
 ---
 
-## 🏆 Professional Achievements
+## 🐾 About Me
 
-- 👨‍⚕️ **15+ Years** in Veterinary Medicine
+I'm a **veterinarian turned AI researcher and full-stack developer** based in Karbala, Iraq. I bridge the gap between veterinary medicine and cutting-edge technology to solve real-world problems in animal healthcare.
+
+- 🏥 **Director** at Karbala Veterinary Hospital
 - 🎓 **PhD** in Artificial Intelligence
-- 🏥 **Director** of Karbala Veterinary Hospital
-- 💻 **26+ Projects** on GitHub
-- 🤖 **AI Researcher** in Medical Diagnosis
-- 🇮🇶 **Tech Leader** in Iraq
-
----
-
-## 🔬 Specializations
-
-### Veterinary Medicine 🐾
-- Animal Surgery
-- Radiographic Diagnosis
-- Pet Healthcare
-- Hospital Management
-
-### Technology 💻
-- **AI/ML**: TensorFlow, PyTorch, Computer Vision
-- **Backend**: Python, FastAPI, PostgreSQL
-- **Frontend**: React, TypeScript, Tailwind CSS
-- **Mobile**: Flutter (iOS/Android)
-- **DevOps**: Docker, Kubernetes, AWS
-- **Security**: Penetration Testing, Network Security
+- 💻 **Building** open-source tools for veterinary diagnostics
+- 🌍 **Mission**: Make veterinary care accessible to everyone, everywhere
+- 🚀 **Currently working on**: NeuroVet AI — AI-powered X-ray diagnosis
 
 ---
 
 ## 🛠️ Tech Stack
 
-### Languages
+### Languages & Frameworks
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 
-### AI/ML
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-
-### Backend
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-
 ### Frontend
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
-### DevOps
+### Backend & Databases
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+
+### AI/ML & DevOps
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🤖 AI & Machine Learning
+### 🧠 [NeuroVet AI](https://github.com/7esttt-byte/neurovet-ai)
+> AI-powered veterinary diagnosis from X-ray images — 90%+ accuracy, 100% offline, open source
 
-#### 1. NeuroVet AI
-Multi-modal AI Veterinary Diagnosis System
-- X-ray Analysis
-- Lab Results Interpretation
-- Behavioral Analysis
-- **Tech**: Python, TensorFlow, FastAPI, OpenCV
+[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python)](https://github.com/7esttt-byte/neurovet-ai)
+[![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi)](https://github.com/7esttt-byte/neurovet-ai)
+[![TFLite](https://img.shields.io/badge/TFLite-FF6F00?style=flat-square&logo=tensorflow)](https://github.com/7esttt-byte/neurovet-ai)
 
-[![ReadMe Card](https://github-readme-stats.vercel.app/api/pin/?username=7esttt-byte&repo=neurovet-ai&theme=radical)](https://github.com/7esttt-byte/neurovet-ai)
+### 🏥 [Karbala Vet Hospital](https://github.com/7esttt-byte/karbala-vet-hospital)
+> Professional veterinary hospital website with Arabic RTL support
 
----
+[![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5)](https://7esttt-byte.github.io/karbala-vet-hospital/)
+[![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3)](https://7esttt-byte.github.io/karbala-vet-hospital/)
 
-#### 2. CodeGuardian AI
-AI-powered Code Protection & Auto-fix System
-- Real-time Error Detection
-- Automatic Code Fixes
-- Security Vulnerability Detection
-- **Tech**: Python, AST, Machine Learning
+### 🎨 [GitHub Profile Generator](https://github.com/7esttt-byte/7esttt-byte/tree/github-profile-generator)
+> Create stunning GitHub profiles with badges, stats, and animations in seconds
 
-[![ReadMe Card](https://github-readme-stats.vercel.app/api/pin/?username=7esttt-byte&repo=codeguardian-ai&theme=radical)](https://github.com/7esttt-byte/codeguardian-ai)
-
----
-
-#### 3. PredictiveOps
-Predictive System Failure Detection
-- Log Analysis
-- Anomaly Detection
-- Failure Prediction
-- **Tech**: Python, Prophet, LSTM
-
-[![ReadMe Card](https://github-readme-stats.vercel.app/api/pin/?username=7esttt-byte&repo=predictiveops&theme=radical)](https://github.com/7esttt-byte/predictiveops)
-
----
-
-#### 4. Sentinel AI
-AI-powered Cyber Defense System
-- Real-time Threat Detection
-- Automated Response
-- Network Monitoring
-- **Tech**: Python, Scikit-learn, Suricata
-
-[![ReadMe Card](https://github-readme-stats.vercel.app/api/pin/?username=7esttt-byte&repo=sentinel-ai&theme=radical)](https://github.com/7esttt-byte/sentinel-ai)
-
----
-
-### 🛠️ Developer Tools
-
-#### 5. AutoDoc AI
-Intelligent Documentation Generator
-- Automatic README Generation
-- API Documentation
-- Code Comments
-- **Tech**: Python, NLP, GPT-4
-
-[![ReadMe Card](https://github-readme-stats.vercel.app/api/pin/?username=7esttt-byte&repo=autodoc-ai&theme=radical)](https://github.com/7esttt-byte/autodoc-ai)
-
----
-
-#### 6. CodeReview AI
-AI Code Review Assistant
-- Bug Detection
-- Performance Issues
-- Security Vulnerabilities
-- **Tech**: Python, AST, ML Models
-
-[![ReadMe Card](https://github-readme-stats.vercel.app/api/pin/?username=7esttt-byte&repo=codereview-ai&theme=radical)](https://github.com/7esttt-byte/codereview-ai)
-
----
-
-#### 7. SmartCommit
-AI-powered Commit Assistant
-- Smart Commit Messages
-- Code Change Analysis
-- Breaking Change Detection
-- **Tech**: Python, GitPython, NLP
-
-[![ReadMe Card](https://github-readme-stats.vercel.app/api/pin/?username=7esttt-byte&repo=smartcommit&theme=radical)](https://github.com/7esttt-byte/smartcommit)
-
----
-
-### 🏥 Healthcare & Medical
-
-#### 8. MediCore
-Open Source Medical Framework
-- Patient Management
-- Appointment System
-- EHR (Electronic Health Records)
-- **Tech**: Python, FastAPI, PostgreSQL, React
-
-[![ReadMe Card](https://github-readme-stats.vercel.app/api/pin/?username=7esttt-byte&repo=medicore&theme=radical)](https://github.com/7esttt-byte/medicore)
-
----
-
-#### 9. Vet Hospital System
-Complete Veterinary Hospital Management
-- **Backend**: FastAPI + PostgreSQL
-- **Frontend**: React Dashboard
-- **Mobile**: Flutter App
-- **AI**: Diagnosis System
-
-[![ReadMe Card](https://github-readme-stats.vercel.app/api/pin/?username=7esttt-byte&repo=vet-hospital-backend&theme=radical)](https://github.com/7esttt-byte/vet-hospital-backend)
-
-[![ReadMe Card](https://github-readme-stats.vercel.app/api/pin/?username=7esttt-byte&repo=vet-dashboard-react&theme=radical)](https://github.com/7esttt-byte/vet-dashboard-react)
-
----
-
-### ⚡ Platforms & Infrastructure
-
-#### 10. EdgeAI Platform
-Edge AI Deployment Platform
-- Model Optimization
-- Edge Deployment
-- Federated Learning
-- **Tech**: TensorFlow Lite, ONNX, Rust
-
-[![ReadMe Card](https://github-readme-stats.vercel.app/api/pin/?username=7esttt-byte&repo=edgeai-platform&theme=radical)](https://github.com/7esttt-byte/edgeai-platform)
-
----
-
-#### 11. DataInsight AI
-Intelligent Data Analysis Platform
-- AutoML
-- Natural Language Insights
-- Data Visualization
-- **Tech**: Python, Pandas, AutoML, Plotly
-
-[![ReadMe Card](https://github-readme-stats.vercel.app/api/pin/?username=7esttt-byte&repo=datainsight-ai&theme=radical)](https://github.com/7esttt-byte/datainsight-ai)
+[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python)](https://github.com/7esttt-byte/7esttt-byte/tree/github-profile-generator)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript)](https://github.com/7esttt-byte/7esttt-byte/tree/github-profile-generator)
 
 ---
 
@@ -209,101 +84,88 @@ Intelligent Data Analysis Platform
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=7esttt-byte&show_icons=true&theme=radical&locale=ar&hide_border=true&count_private=true)
+![Wissam's GitHub Stats](https://github-readme-stats.vercel.app/api?username=7esttt-byte&show_icons=true&theme=radical&hide_border=true&count_private=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=7esttt-byte&layout=compact&theme=radical&locale=ar&hide_border=true)
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=7esttt-byte&theme=radical&hide_border=true)
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=7esttt-byte&theme=radical&locale=ar&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=7esttt-byte&layout=compact&theme=radical&hide_border=true)
+
+![Trophy](https://github-profile-trophy.vercel.app/?username=7esttt-byte&theme=radical&no-frame=true&column=7)
 
 </div>
 
 ---
 
-## 🎯 2026 Goals
+## 📈 Activity Graph
 
-### Q1 (Jan-Mar)
-- [x] Build 10 AI-powered projects
-- [x] Create comprehensive portfolio
-- [ ] Launch production-ready applications
-- [ ] Write 5 technical articles
-
-### Q2 (Apr-Jun)
-- [ ] Build mobile apps (Flutter)
-- [ ] Contribute to 10 open source projects
-- [ ] Reach 100 GitHub followers
-- [ ] Create YouTube tutorials
-
-### Q3 (Jul-Sep)
-- [ ] Publish 2 AI research papers
-- [ ] Speak at tech conferences
-- [ ] Build SaaS product
-- [ ] Reach 500 stars
-
-### Q4 (Oct-Dec)
-- [ ] Launch AI-powered veterinary platform
-- [ ] Build tech community in Iraq
-- [ ] Reach 1000 followers
-- [ ] Mentor 50+ developers
+[![Activity Graph](https://activity-graph.herokuapp.com/graph?username=7esttt-byte&theme=redical)](https://github.com/7esttt-byte)
 
 ---
 
-## 📝 Latest Articles
+## 🏆 Achievements
 
-- [Building Multi-modal AI for Veterinary Diagnosis](https://medium.com/@drwissam)
-- [The Future of AI in Healthcare](https://medium.com/@drwissam)
-- [From Veterinarian to AI Researcher](https://medium.com/@drwissam)
-
----
-
-## 🎓 Education & Certifications
-
-- 🎓 **PhD** in Artificial Intelligence - University of Baghdad (2015)
-- 🏥 **Board Certified** Veterinary Medicine - Iraqi Veterinary Council (2010)
-- 💻 **Full-Stack Web Development** - Coursera (2020)
-- 🤖 **Deep Learning Specialization** - DeepLearning.AI (2021)
+- 🎓 **PhD in Artificial Intelligence** — Focus on medical image analysis
+- 🏥 **Director** — Karbala Veterinary Hospital
+- 🐾 **Senior Chief Veterinarian** — 10+ years experience
+- 💻 **Full-Stack Developer** — Built 20+ production applications
+- 🌍 **Open Source Advocate** — Contributing to make tech accessible
 
 ---
 
-## 🌟 Open Source Contributions
+## 🎯 Current Focus
 
-- [TensorFlow](https://github.com/tensorflow/tensorflow) - Documentation
-- [FastAPI](https://github.com/tiangolo/fastapi) - Arabic translation
-- [React](https://github.com/facebook/react) - Bug fixes
+```python
+current_projects = {
+    "NeuroVet AI": "🧠 AI veterinary diagnosis — TensorFlow Lite + FastAPI",
+    "VetHospital SaaS": "🏥 Cloud-based veterinary management platform",
+    "AI Code Reviewer": "🤖 Automated code review with LLMs",
+    "GitHub Profile Generator": "🎨 Tool to create stunning GitHub profiles"
+}
+
+goals_2026 = [
+    "🚀 Launch NeuroVet AI on Product Hunt",
+    "⭐ Reach 10K+ GitHub stars across projects",
+    "📝 Publish 12 technical articles",
+    "🎤 Speak at 3 tech conferences",
+    "🌍 Build tech community in Karbala (100+ members)"
+]
+```
 
 ---
 
-## 📫 Connect With Me
+## 🤝 Connect with Me
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vetkarbala@gmail.com)
+[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/7esttt_byte)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/dr-wissam-saber)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/7esttt-byte)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/drwissam)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/drwissam)
-[![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@drwissam)
+[![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@wissam-saber)
+[![Dev.to](https://img.shields.io/badge/Dev.to-0A0A0A?style=for-the-badge&logo=dev.to&logoColor=white)](https://dev.to/7esttt_byte)
 
 </div>
 
 ---
 
-## 💼 Services
+## 💡 Random Dev Quote
 
-- 🏥 **Consulting**: Veterinary Hospital Management
-- 💻 **Development**: Full-Stack Web Applications
-- 🤖 **AI Solutions**: Custom Machine Learning Models
-- 📱 **Mobile Apps**: iOS & Android Development
-- 🔒 **Security**: Penetration Testing & Auditing
-- 📚 **Training**: Technical Workshops & Courses
+[![Readme Quotes](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)](https://github.com/piyushsuthar/github-readme-quotes)
+
+---
+
+## 🐍 Contribution Snake
+
+![Snake animation](https://raw.githubusercontent.com/7esttt-byte/7esttt-byte/output/github-contribution-grid-snake.svg)
 
 ---
 
 <div align="center">
 
-### 💡 "Medicine heals the body, Technology heals processes, AI saves lives"
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer">
 
-**⭐ If you find my work valuable, please star my projects! ⭐**
+### ⭐ Star my repos if you find them useful! ⭐
 
-![Profile Views](https://komarev.com/ghpvc/?username=7esttt-byte&color=brightgreen&style=flat-square)
+![Visitor Count](https://profile-counter.glitch.me/7esttt-byte/count.svg)
 
 **Made with ❤️ in Karbala, Iraq**
 
